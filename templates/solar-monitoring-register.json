@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "1.0.0",
+  "templatePurpose": "Private administrative record for solar monitoring access and handover evidence; not an equipment commissioning procedure.",
+  "plantReference": "",
+  "platformName": null,
+  "registerRevision": null,
+  "reviewDate": null,
+  "allowedVerificationStatuses": [
+    "not_started",
+    "pending",
+    "verified",
+    "not_applicable"
+  ],
+  "responsibleRole": {
+    "ownerAccountAdministrator": null,
+    "ownerOperationsReviewer": null,
+    "serviceProviderAdministrator": null,
+    "alarmResponse": null,
+    "renewals": null,
+    "handoverAcceptance": null
+  },
+  "ownerAccess": {
+    "verificationStatus": "not_started",
+    "demonstratedFunctions": [],
+    "permissionReviewEvidenceReference": null,
+    "recoveryArrangementEvidenceReference": null,
+    "administratorReplacementProcedureReference": null,
+    "verificationDate": null,
+    "notApplicableReason": null
+  },
+  "dataExports": [
+    {
+      "datasetName": null,
+      "verificationStatus": "not_started",
+      "samplePeriodStart": null,
+      "samplePeriodEnd": null,
+      "samplingInterval": null,
+      "units": null,
+      "timeZone": null,
+      "format": null,
+      "retentionLimit": null,
+      "exportLimit": null,
+      "gapsOrEstimatedValuesNotes": null,
+      "ownerOpenedExport": null,
+      "evidenceReference": null,
+      "responsibleRole": null,
+      "verificationDate": null,
+      "notApplicableReason": null
+    }
+  ],
+  "alarmRouting": {
+    "verificationStatus": "not_started",
+    "alertTypesReviewed": [],
+    "recipientRoles": [],
+    "responseRole": null,
+    "escalationProcedureReference": null,
+    "outOfHoursCoverageReference": null,
+    "supportedTestOrReviewEvidenceReference": null,
+    "communicationsGapReviewProcedureReference": null,
+    "verificationDate": null,
+    "notApplicableReason": null
+  },
+  "recurringServices": [
+    {
+      "serviceName": null,
+      "verificationStatus": "not_started",
+      "responsibleOrganisationOrRole": null,
+      "renewalOrReviewDate": null,
+      "agreementReference": null,
+      "supportRouteReference": null,
+      "expiryConsequenceConfirmed": null,
+      "expiryConsequenceNotes": null,
+      "verificationDate": null,
+      "notApplicableReason": null
+    }
+  ],
+  "providerChange": {
+    "verificationStatus": "not_started",
+    "vendorProcedureReference": null,
+    "procedureRevisionOrRetrievalDate": null,
+    "requiredApprovalRoles": [],
+    "affectedSiteOrAssetScope": null,
+    "historicalRecordsTreatmentConfirmed": null,
+    "historicalRecordsTreatmentNotes": null,
+    "incomingAndOutgoingAccessCheckProcedureReference": null,
+    "supportRouteReference": null,
+    "verificationDate": null,
+    "notApplicableReason": null
+  },
+  "openItems": [
+    {
+      "reference": null,
+      "requiredDecisionOrEvidence": null,
+      "responsibleRole": null,
+      "dueDate": null,
+      "verificationStatus": "not_started",
+      "resolutionEvidenceReference": null,
+      "acceptedDate": null,
+      "notApplicableReason": null
+    }
+  ],
+  "acceptance": {
+    "verificationStatus": "not_started",
+    "decisionAndConditions": null,
+    "acceptedByRole": null,
+    "acceptedDate": null,
+    "evidenceReference": null,
+    "notApplicableReason": null
+  },
+  "completionRules": [
+    "Unknown values stay null until confirmed; empty arrays mean no entries have been recorded, not that no requirement exists.",
+    "Duplicate placeholder rows when multiple datasets, services or open items need to be tracked; remove unused placeholder rows with a recorded reason where appropriate.",
+    "A verified check needs dated evidence accepted by its responsible reviewer; not_applicable needs a reason.",
+    "Record roles and controlled evidence references, not names, email addresses, account identifiers, passwords, recovery codes or API credentials.",
+    "Do not perform a live provider migration, create an electrical fault or change equipment settings solely to complete this register.",
+    "Keep completed project records private. Platform features, transfer rights and data retention depend on the actual installation and agreements."
+  ]
+}

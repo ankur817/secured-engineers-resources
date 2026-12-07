@@ -1,0 +1,37 @@
+name: Improve a resource
+description: Report a calculation issue or suggest a field using a fictional example.
+title: "Resource feedback: "
+body:
+  - type: markdown
+    attributes:
+      value: "This issue is public. No real quotations, client names, drawings, personal information or credentials. Use fictional values."
+  - type: dropdown
+    id: resource
+    attributes:
+      label: Which resource?
+      options:
+        - Comparison code or demo
+        - Tender checklist or scope matrix
+        - Handover or solar monitoring register
+        - Project enquiry brief
+        - Documentation or accessibility
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What needs to change?
+      description: Explain the missing field, unexpected result or accessibility problem.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Fictional example and expected result
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Public information check
+      options:
+        - label: This report contains only fictional examples and no private project information.
+          required: true

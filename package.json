@@ -1,0 +1,17 @@
+{
+  "name": "secured-engineers-resources",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Open electrical and MEPF procurement resources from Secured Engineers.",
+  "homepage": "https://ankur817.github.io/secured-engineers-resources/",
+  "license": "SEE LICENSE IN LICENSE-CODE AND LICENSE-DOCS",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node scripts/check-resources.mjs",
+    "build": "node scripts/build.mjs"
+  }
+}
