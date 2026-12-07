@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "Open Engineering Procurement Toolkit",
+  "version": "1.0.0",
+  "publisher": {
+    "name": "Secured Engineers Pvt. Ltd.",
+    "url": "https://www.securedengineers.com/"
+  },
+  "repository": "https://github.com/ankur817/secured-engineers-resources",
+  "demo": "https://ankur817.github.io/secured-engineers-resources/",
+  "scope": "Reusable procurement arithmetic and administrative templates; no design certification, legal interpretation or contractor recommendation.",
+  "resources": [
+    {
+      "id": "tender-readiness",
+      "title": "Tender readiness checklist",
+      "sourcePath": "docs/tender-readiness-checklist.md",
+      "format": "text/markdown",
+      "url": "https://github.com/ankur817/secured-engineers-resources/blob/main/docs/tender-readiness-checklist.md"
+    },
+    {
+      "id": "quote-matrix",
+      "title": "Scope and quotation comparison template",
+      "sourcePath": "templates/scope-and-quotation-comparison.md",
+      "format": "text/markdown",
+      "url": "https://github.com/ankur817/secured-engineers-resources/blob/main/templates/scope-and-quotation-comparison.md"
+    },
+    {
+      "id": "document-handover",
+      "title": "Handover document register",
+      "sourcePath": "templates/handover-document-register.md",
+      "format": "text/markdown",
+      "url": "https://github.com/ankur817/secured-engineers-resources/blob/main/templates/handover-document-register.md"
+    },
+    {
+      "id": "monitoring-handover",
+      "title": "Solar monitoring handover checklist",
+      "sourcePath": "docs/solar-monitoring-handover.md",
+      "format": "text/markdown",
+      "url": "https://github.com/ankur817/secured-engineers-resources/blob/main/docs/solar-monitoring-handover.md"
+    },
+    {
+      "id": "monitoring-register",
+      "title": "Blank solar monitoring register",
+      "sourcePath": "templates/solar-monitoring-register.json",
+      "format": "application/json",
+      "url": "https://ankur817.github.io/secured-engineers-resources/templates/solar-monitoring-register.json"
+    },
+    {
+      "id": "project-brief",
+      "title": "Project enquiry brief",
+      "sourcePath": "templates/project-enquiry-brief.md",
+      "format": "text/markdown",
+      "url": "https://github.com/ankur817/secured-engineers-resources/blob/main/templates/project-enquiry-brief.md"
+    },
+    {
+      "id": "comparison-method",
+      "title": "Quotation comparison method and API",
+      "sourcePath": "docs/quote-comparison-method.md",
+      "format": "text/markdown",
+      "url": "https://github.com/ankur817/secured-engineers-resources/blob/main/docs/quote-comparison-method.md"
+    },
+    {
+      "id": "comparison-source",
+      "title": "Quotation comparison JavaScript module",
+      "sourcePath": "src/quote-comparison.mjs",
+      "format": "text/javascript",
+      "url": "https://ankur817.github.io/secured-engineers-resources/src/quote-comparison.mjs"
+    }
+  ]
+}

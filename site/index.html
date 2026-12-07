@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Engineering Procurement Toolkit | Secured Engineers</title>
+  <meta name="description" content="Reusable quotation-comparison code, tender checklists and solar monitoring handover registers. Open source, with a private browser demo and documented methods.">
+  <link rel="canonical" href="https://ankur817.github.io/secured-engineers-resources/">
+  <meta property="og:title" content="Open Engineering Procurement Toolkit | Secured Engineers">
+  <meta property="og:description" content="Compare scope before price. Test the open-source library and reuse practical tender and handover templates.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ankur817.github.io/secured-engineers-resources/">
+  <meta name="theme-color" content="#a52428">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="alternate" type="application/json" href="./resources.json" title="Resource catalogue">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Open Engineering Procurement Toolkit","url":"https://ankur817.github.io/secured-engineers-resources/","description":"Open-source procurement code and administrative templates for electrical, MEPF and solar projects.","isAccessibleForFree":true,"publisher":{"@type":"Organization","name":"Secured Engineers Pvt. Ltd.","url":"https://www.securedengineers.com/"},"about":["Quotation scope comparison","Tender preparation","Solar monitoring handover"],"license":"https://creativecommons.org/licenses/by/4.0/","hasPart":{"@type":"SoftwareSourceCode","name":"Quotation scope comparison library","codeRepository":"https://github.com/ankur817/secured-engineers-resources","programmingLanguage":"JavaScript","license":"https://opensource.org/license/mit"}}</script>
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar wrap">
+    <a class="wordmark" href="https://www.securedengineers.com/?utm_source=github&utm_medium=referral&utm_campaign=engineering_resources&utm_content=toolkit_header"><span class="mark" aria-hidden="true">SE</span><span>SECURED ENGINEERS<small>OPEN RESOURCES</small></span></a>
+    <nav aria-label="Main"><a href="#library">Templates</a><a href="#demo">Code demo</a><a href="https://github.com/ankur817/secured-engineers-resources">View source ↗</a></nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap">
+      <p class="eyebrow">For project owners, engineers &amp; procurement teams</p>
+      <h1>Compare the scope.<br>Then compare the price.</h1>
+      <p class="intro">A small, open toolkit for the questions that get lost between a quotation and a handover. Copy the templates, inspect the arithmetic, and adapt the code to your own workflow.</p>
+      <div class="actions"><a class="button primary" href="#demo">Try the comparison library</a><a class="button" href="#library">Browse the resources</a></div>
+      <div class="facts"><span>No sign-up</span><span>No quote uploads</span><span>Reusable source code</span></div>
+    </section>
+    <section class="section wrap" id="library" aria-labelledby="library-title">
+      <div class="section-title"><div><p class="eyebrow">01 / The resource shelf</p><h2 id="library-title">Take a useful starting point.</h2></div><a href="https://github.com/ankur817/secured-engineers-resources/archive/refs/heads/main.zip">Download the repository ↓</a></div>
+      <div class="cards">
+        <article class="card"><span class="tag">BEFORE TENDER</span><h3>Tender readiness checklist</h3><p>Collect drawings, boundaries, quantities and acceptance requirements before asking bidders to price the same job.</p><a href="https://github.com/ankur817/secured-engineers-resources/blob/main/docs/tender-readiness-checklist.md">Read &amp; copy the checklist ↗</a></article>
+        <article class="card"><span class="tag">BEFORE AWARD</span><h3>Scope &amp; quotation matrix</h3><p>Put exclusions, provisional allowances and commercial adjustments beside the evidence that supports them.</p><a href="https://github.com/ankur817/secured-engineers-resources/blob/main/templates/scope-and-quotation-comparison.md">Use the comparison template ↗</a></article>
+        <article class="card"><span class="tag">AT HANDOVER</span><h3>Document closeout register</h3><p>Track drawings, inspection records, manuals and open documents, with an owner and a status for every item.</p><a href="https://github.com/ankur817/secured-engineers-resources/blob/main/templates/handover-document-register.md">Use the handover register ↗</a></article>
+        <article class="card"><span class="tag">SOLAR OPERATIONS</span><h3>Monitoring access handover</h3><p>Check owner accounts, sample exports, alarm responsibilities, renewals and the procedure for changing providers.</p><a href="https://github.com/ankur817/secured-engineers-resources/blob/main/docs/solar-monitoring-handover.md">Read the checklist ↗</a><a class="secondary-link" href="./templates/solar-monitoring-register.json" download>Download blank JSON register ↓</a></article>
+        <article class="card"><span class="tag">PROJECT PREPARATION</span><h3>A better project enquiry</h3><p>Describe the site, the package, the documents available and what remains undecided before requesting a proposal.</p><a href="https://github.com/ankur817/secured-engineers-resources/blob/main/templates/project-enquiry-brief.md">Copy the project brief ↗</a></article>
+        <article class="card code-card"><span class="tag">FOR DEVELOPERS</span><h3>The method is inspectable.</h3><p>A dependency-free JavaScript module with exact paise arithmetic and tests for missing scope, mixed tax bases and ties.</p><a href="https://github.com/ankur817/secured-engineers-resources/blob/main/docs/quote-comparison-method.md">Read the API &amp; method ↗</a><a class="secondary-link" href="./src/quote-comparison.mjs" download>Download the module ↓</a></article>
+      </div>
+    </section>
+    <section class="demo-section" id="demo" aria-labelledby="demo-title"><div class="wrap">
+      <p class="eyebrow">02 / Interactive library demo</p><h2 id="demo-title">A lower quote can cost more.</h2>
+      <p class="section-intro">Try two to five fictional bids. All amounts are INR on one agreed tax basis. A missing allowance stays unresolved; entering <strong>0</strong> means you have confirmed none is needed.</p>
+      <p class="privacy">The calculation runs in your browser. This page does not upload or save your entries. Your exported report stays on your device.</p>
+      <noscript><p class="notice">JavaScript is needed for this demo. All templates and the documented method above remain available without it.</p></noscript>
+      <div id="demo-app" hidden>
+        <div class="demo-toolbar"><button type="button" id="example">Load a fictional example</button><button type="button" id="add">Add a bid</button><button type="button" id="reset">Clear entries</button></div>
+        <form id="comparison-form" novalidate><div id="bid-list" class="bid-list"></div><button class="button primary" type="submit">Compare on a common scope</button></form>
+        <div id="results" class="results" aria-live="polite" aria-atomic="true"><p>Enter your assumptions, then compare. Blank required amounts do not become zero.</p></div>
+        <button type="button" id="export" hidden>Download comparison report (.json)</button>
+      </div>
+      <details class="method"><summary>What the arithmetic does—and what you still need to check</summary><p><strong>Comparable total = quoted total + required-scope allowance − optional-scope deduction + other signed adjustments.</strong></p><p>Required-scope allowances need a quantity, rate source and reviewer agreement. Optional deductions and other adjustments default to zero if left blank. Confirm that no further adjustment remains unpriced before relying on the result.</p><p>The library blocks ranking when a required amount or tax basis is missing, amounts are invalid, currencies differ from INR or tax bases differ. It does not calculate tax, assess design adequacy, verify quantities, assess delivery or choose a technically suitable contractor.</p><p>This is a reusable code demo. For the existing buyer-facing tool and wider guidance, visit the <a href="https://www.securedengineers.com/mep-quotation-comparison-calculator/?utm_source=github&utm_medium=referral&utm_campaign=engineering_resources&utm_content=existing_comparator">website quotation comparison calculator</a>.</p></details>
+    </div></section>
+    <section class="section wrap support"><div><p class="eyebrow">03 / Put the documents to work</p><h2>Need a project-specific review?</h2><p>The toolkit helps organise questions. Secured Engineers offers scoped drawing, BOQ and quotation reviews. Share project documents through the website’s enquiry process.</p><div class="actions"><a class="button primary" href="https://www.securedengineers.com/technical-review/?utm_source=github&utm_medium=referral&utm_campaign=engineering_resources&utm_content=quotation_tool">Request a technical review ↗</a><a class="button" href="https://www.securedengineers.com/rfq/?utm_source=github&utm_medium=referral&utm_campaign=engineering_resources&utm_content=project_brief">Have a tender-ready scope? Send an RFQ ↗</a></div></div><aside><h3>Make the resource better</h3><p>Found a missing field or a calculation issue? Report it with a fictional example. Keep client quotes, drawings, contact details and credentials out of public issues.</p><a href="https://github.com/ankur817/secured-engineers-resources/issues/new/choose">Suggest an improvement ↗</a></aside></section>
+  </main>
+  <footer class="wrap"><p>Published by <a href="https://www.securedengineers.com/?utm_source=github&utm_medium=referral&utm_campaign=engineering_resources&utm_content=footer">Secured Engineers Pvt. Ltd.</a></p><p>Code: MIT · Original templates: CC BY 4.0 · <a href="./resources.json">Machine-readable catalogue</a> · <a href="https://github.com/ankur817/secured-engineers-resources/releases">Version history</a></p></footer>
+</body>
+</html>
